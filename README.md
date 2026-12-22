@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/shader-astra-logo-256.png" width="120" alt="M1ghtyRaven">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/shader-astra-logo-256.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/shader-astra-logo-light-256.png">
+    <img src="assets/shader-astra-logo-256.png" width="120" alt="Shader Astra logo: three white raven feathers with a purple glow">
+  </picture>
 </p>
 
 <h1 align="center">M1ghtyRaven</h1>
