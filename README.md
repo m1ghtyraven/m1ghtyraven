@@ -60,6 +60,12 @@ GitHub Actions. The source is private.
 
 **Claude 101**, Claude Academy. Issued December 30, 2026. [Verify](https://academy.claude.com/verify/d411566c18bbad4a93cab4a259c0bb84)
 
+<a href="https://academy.claude.com/verify/d2b95dff7ad9d715107bac0fe3247ff5">
+  <img src="assets/ai-fluency-badge.png" width="320" alt="Claude Academy course completion badge: AI Fluency: Framework and foundations">
+</a>
+
+**AI Fluency: Framework and foundations**, Claude Academy. Issued December 30, 2026. [Verify](https://academy.claude.com/verify/d2b95dff7ad9d715107bac0fe3247ff5)
+
 ## Connect
 
 [![TikTok](https://img.shields.io/badge/TikTok-@m1ghtyraven-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@m1ghtyraven)
