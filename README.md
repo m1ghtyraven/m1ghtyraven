@@ -52,6 +52,14 @@ GitHub Actions. The source is private.
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![TikTok Live](https://img.shields.io/badge/TikTok%20Live-000000?style=flat-square&logo=tiktok&logoColor=white)
 
+## Certifications
+
+<a href="https://academy.claude.com/verify/d411566c18bbad4a93cab4a259c0bb84">
+  <img src="assets/claude-101-badge.png" width="320" alt="Claude Academy course completion badge: Claude 101">
+</a>
+
+**Claude 101**, Claude Academy. Issued December 30, 2026. [Verify](https://academy.claude.com/verify/d411566c18bbad4a93cab4a259c0bb84)
+
 ## Connect
 
 [![TikTok](https://img.shields.io/badge/TikTok-@m1ghtyraven-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@m1ghtyraven)
